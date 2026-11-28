@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+## [2.1.0] — 2026-11-27
+
+First release from the new `2.1.x` branch. Covers everything since 2.0.1, the last published release.
+
 ### Changed
 
 - Accessibility: a view without a Pattern gets a real toggle button per card (hidden until it has focus) instead of a focusable card face with no button role, and Escape shows the front again; the hidden face is `inert` (the back is printed inert, so a Tab before the script runs skips it) instead of rewriting every control's tabindex; focus inside a face that hides moves to the toggle before the face goes inert; the toggle's changing text is its only state (no aria-expanded); the per-card "Front/Back Side Content" labels are no longer headings; the back face no longer slides or fades in when the visitor asks for reduced motion.
