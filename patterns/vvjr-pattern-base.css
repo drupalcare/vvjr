@@ -344,7 +344,7 @@
   -webkit-mask: none;
   mask: none;
 }
-:where(.vvj-pattern.vvjr.vvjr-stacked.vvjr-stacked) :where(.reveal-inner) :where(.reveal-item) > :where(.back-box) > * {
+.vvj-pattern.vvjr.vvjr-stacked.vvjr-stacked :where(.reveal-inner) :where(.reveal-item) > :where(.back-box) > * {
   transform: none;
   opacity: 1;
 }

@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+### Fixed
+
+- Patterns: on narrow screens, where cards stack, the Cover Pattern's text and link are visible again.
+
 ## [2.1.0] — 2026-11-27
 
 First release from the new `2.1.x` branch. Covers everything since 2.0.1, the last published release.
