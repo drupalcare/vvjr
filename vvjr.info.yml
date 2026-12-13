@@ -1,6 +1,6 @@
 name: 'Views Vanilla JavaScript Reveal - VVJR'
 type: module
-description: 'Displays Views results with accessible reveal-on-interaction effects.'
+description: 'Displays Views results with accessible reveal-on-interaction effects. <a href="https://docs.flashwebcenter.com/vvjr">Documentation</a>, <a href="https://apex.flashwebcenter.com/projects/vvj/vvjr/demo">Live demo</a>'
 core_version_requirement: ^11.3 || ^12
 package: VVJ
 php: 8.3
