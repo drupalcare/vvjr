@@ -367,7 +367,7 @@
         inner.addEventListener(
           'click',
           (event) => {
-            const target = event.target;
+            const { target } = event;
             if (target instanceof Element && target.closest(INTERACTIVE)) {
               return;
             }
